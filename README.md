@@ -10,17 +10,17 @@
 
 ```text
 https://007168.xyz/
-https://github.com/tony155142/-WangDu-VPN/releases
+https://github.com/tony155142/WangDu-VPN/releases
 ```
 
 ## 说明
 
-本仓库仅用于软件下载和版本说明，不放软件源码、账号数据、代理数据或服务器凭据。
+本仓库仅用于软件下载和版本说明。这里不放软件源码、账号数据、代理数据或服务器凭据。
 
 ## 反馈
 
 问题反馈：
 
 ```text
-https://github.com/tony155142/-WangDu-VPN/issues
+https://github.com/tony155142/WangDu-VPN/issues
 ```
